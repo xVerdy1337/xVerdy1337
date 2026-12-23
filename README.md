@@ -1,12 +1,12 @@
 <picture>
-  <source media="(max-width: 720px)" srcset="./assets/mobile.svg">
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 940px)" srcset="./assets/mobile.svg">
   <img src="./assets/skyline.svg" width="100%" alt="Artem Grashenko — Fullstack developer">
 </picture>
 
 <p align="center">
   <a href="https://t.me/xVerdy1337"><img src="./assets/telegram.svg" width="17" align="absmiddle" alt="Telegram">&nbsp;@xVerdy1337</a>
   &nbsp;&nbsp;
-  <a href="mailto:artgrach86@gmail.com"><img src="./assets/mail.svg" width="17" align="absmiddle" alt="Почта">&nbsp;artgrach86@gmail.com</a>
+  <a href="mailto:artgrach86@gmail.com">✉︎&nbsp;artgrach86@gmail.com</a>
 </p>
 
 ## Стек
@@ -33,16 +33,16 @@
 ## Проекты
 
 <p>
-  <a href="https://github.com/xVerdy1337/jevio-sentinel"><img src="./assets/sentinel.svg" width="46" align="left" alt=""><b>Jevio Sentinel</b></a> · <a href="https://xverdy1337.github.io/jevio-sentinel/">Демо&nbsp;↗</a> · <a href="./sentinel.png">Скриншот</a><br>
+  <a href="https://github.com/xVerdy1337/jevio-sentinel"><img src="./assets/sentinel.svg" width="46" align="left" alt=""><b>Jevio Sentinel</b></a> ·&nbsp;<a href="https://xverdy1337.github.io/jevio-sentinel/">Демо&nbsp;↗</a> ·&nbsp;<a href="./sentinel.png">Скриншот</a><br>
   Мониторинг Linux-серверов и разбор сбоев в Docker.
 </p>
 
 <p>
-  <a href="https://github.com/xVerdy1337/tg-proxy-android"><img src="./assets/unblocker.svg" width="46" align="left" alt=""><b>Jevio Unblocker</b></a> · <a href="https://github.com/xVerdy1337/tg-proxy-android/releases/latest">Android&nbsp;↗</a><br>
+  <a href="https://github.com/xVerdy1337/tg-proxy-android"><img src="./assets/unblocker.svg" width="46" align="left" alt=""><b>Jevio Unblocker</b></a> ·&nbsp;<a href="https://github.com/xVerdy1337/tg-proxy-android/releases/latest">Android&nbsp;↗</a><br>
   Локальный прокси для Telegram и VPN для других приложений.
 </p>
 
 <p>
-  <a href="https://github.com/xVerdy1337/Tacet-releases"><img src="./assets/tacet.svg" width="46" align="left" alt=""><b>Tacet</b></a> · <a href="https://github.com/xVerdy1337/Tacet-releases/releases/latest">Релизы для Windows&nbsp;↗</a><br>
+  <a href="https://github.com/xVerdy1337/Tacet-releases"><img src="./assets/tacet.svg" width="46" align="left" alt=""><b>Tacet</b></a> ·&nbsp;<a href="https://github.com/xVerdy1337/Tacet-releases/releases/latest">Релизы для Windows&nbsp;↗</a><br>
   Музыкальный плеер с эквалайзером и текстами песен.
 </p>
