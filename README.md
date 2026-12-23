@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 720px)" srcset="./assets/mobile.svg">
-  <img src="./assets/sky.svg" width="100%" alt="Artem Grashenko — Fullstack developer">
+  <img src="./assets/skyline.svg" width="100%" alt="Artem Grashenko — Fullstack developer">
 </picture>
 
 <p align="center">
