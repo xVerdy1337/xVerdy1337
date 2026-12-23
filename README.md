@@ -1,25 +1,48 @@
-[![Artem Grashenko — Fullstack developer](./assets/sky.svg)](https://github.com/xVerdy1337)
+<picture>
+  <source media="(max-width: 720px)" srcset="./assets/mobile.svg">
+  <img src="./assets/sky.svg" width="100%" alt="Artem Grashenko — Fullstack developer">
+</picture>
 
-[Telegram · @xVerdy1337](https://t.me/xVerdy1337)　·　[artgrach86@gmail.com](mailto:artgrach86@gmail.com)
+<p align="center">
+  <a href="https://t.me/xVerdy1337"><img src="./assets/telegram.svg" width="17" align="absmiddle" alt="Telegram">&nbsp;@xVerdy1337</a>
+  &nbsp;&nbsp;
+  <a href="mailto:artgrach86@gmail.com"><img src="./assets/mail.svg" width="17" align="absmiddle" alt="Почта">&nbsp;artgrach86@gmail.com</a>
+</p>
 
-## С чем работаю
+## Стек
 
-<table width="100%">
-<tr><td><img align="left" src="./assets/languages.svg" width="20" alt=""> <b>Языки</b></td><td width="680">Python · TypeScript · JavaScript · Go · Kotlin</td></tr>
-<tr><td><img align="left" src="./assets/backend.svg" width="20" alt=""> <b>Бэкенд</b></td><td>FastAPI · SQLAlchemy · Alembic · aiogram · disnake · VKBottle</td></tr>
-<tr><td><img align="left" src="./assets/frontend.svg" width="20" alt=""> <b>Фронтенд</b></td><td>React · Vue · HTML · CSS · Tailwind CSS · Vite</td></tr>
-<tr><td><img align="left" src="./assets/data.svg" width="20" alt=""> <b>Данные</b></td><td>PostgreSQL · Redis · MongoDB · SQLite · SurrealDB</td></tr>
-<tr><td><img align="left" src="./assets/tools.svg" width="20" alt=""> <b>Инструменты</b></td><td>Git · Docker · Docker Compose · Linux · Bash · GitHub Actions · pytest · Playwright</td></tr>
-<tr><td><img align="left" src="./assets/ai.svg" width="20" alt=""> <b>AI</b></td><td>OpenAI API · Gemini API · Anthropic API · Ollama<br>Cursor · Claude Code · Codex</td></tr>
-</table>
+<!-- Логотипы языков из https://github.com/devicons/devicon (MIT, assets/devicon/LICENSE) -->
+<p>
+  <img src="./assets/python.svg" alt="Python">
+  <img src="./assets/typescript.svg" alt="TypeScript">
+  <img src="./assets/javascript.svg" alt="JavaScript">
+  <img src="./assets/go.svg" alt="Go">
+  <img src="./assets/kotlin.svg" alt="Kotlin">
+</p>
+
+<img src="./assets/backend.svg" align="absmiddle" width="18" alt="">&nbsp; <b><samp>БЭКЕНД&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></b> FastAPI · SQLAlchemy · Alembic · aiogram · disnake · VKBottle
+
+<img src="./assets/frontend.svg" align="absmiddle" width="18" alt="">&nbsp; <b><samp>ФРОНТЕНД&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></b> React · Vue · HTML · CSS · Tailwind&nbsp;CSS · Vite
+
+<img src="./assets/data.svg" align="absmiddle" width="18" alt="">&nbsp; <b><samp>ДАННЫЕ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></b> PostgreSQL · Redis · MongoDB · SQLite · SurrealDB
+
+<img src="./assets/tools.svg" align="absmiddle" width="18" alt="">&nbsp; <b><samp>ИНСТРУМЕНТЫ&nbsp;&nbsp;&nbsp;&nbsp;</samp></b> Git · Linux · Bash · Docker&nbsp;Compose · GitHub&nbsp;Actions · pytest · Playwright
+
+<img src="./assets/ai.svg" align="absmiddle" width="18" alt="">&nbsp; <b><samp>AI&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp></b> OpenAI&nbsp;API · Gemini&nbsp;API · Anthropic&nbsp;API · Ollama · Cursor · Claude&nbsp;Code · Codex
 
 ## Проекты
 
-**[Jevio Sentinel](https://github.com/xVerdy1337/jevio-sentinel)**　·　[Демо](https://xverdy1337.github.io/jevio-sentinel/)　·　[Скриншот](./sentinel.png)<br>
-Мониторинг Linux-серверов. В карточке сбоя собраны метрики, логи и события Docker.
+<p>
+  <a href="https://github.com/xVerdy1337/jevio-sentinel"><img src="./assets/sentinel.svg" width="46" align="left" alt=""><b>Jevio Sentinel</b></a> · <a href="https://xverdy1337.github.io/jevio-sentinel/">Демо&nbsp;↗</a> · <a href="./sentinel.png">Скриншот</a><br>
+  Мониторинг Linux-серверов и разбор сбоев в Docker.
+</p>
 
-**[Jevio Unblocker](https://github.com/xVerdy1337/tg-proxy-android)**　·　[Скачать для Android](https://github.com/xVerdy1337/tg-proxy-android/releases/latest)<br>
-Локальный прокси для Telegram и VPN для других приложений. Оба режима работают независимо.
+<p>
+  <a href="https://github.com/xVerdy1337/tg-proxy-android"><img src="./assets/unblocker.svg" width="46" align="left" alt=""><b>Jevio Unblocker</b></a> · <a href="https://github.com/xVerdy1337/tg-proxy-android/releases/latest">Android&nbsp;↗</a><br>
+  Локальный прокси для Telegram и VPN для других приложений.
+</p>
 
-**[Tacet](https://github.com/xVerdy1337/Tacet-releases)**　·　[Скачать для Windows](https://github.com/xVerdy1337/Tacet-releases/releases/latest)<br>
-Музыкальный плеер с плейлистами, текстами песен и эквалайзером. В репозитории только сборки и обновления.
+<p>
+  <a href="https://github.com/xVerdy1337/Tacet-releases"><img src="./assets/tacet.svg" width="46" align="left" alt=""><b>Tacet</b></a> · <a href="https://github.com/xVerdy1337/Tacet-releases/releases/latest">Релизы для Windows&nbsp;↗</a><br>
+  Музыкальный плеер с эквалайзером и текстами песен.
+</p>

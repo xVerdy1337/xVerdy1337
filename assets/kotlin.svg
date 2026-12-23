@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="88" height="42" viewBox="0 0 88 42">
+<title>Kotlin</title>
+<!-- Icon by Devicon contributors, MIT. See devicon/LICENSE. -->
+<rect x=".5" y="3.5" width="87" height="35" rx="8" fill="#17172d" stroke="#36344e"/>
+<svg x="7" y="10" width="22" height="22" viewBox="0 0 128 128"><defs>
+    <linearGradient id="a" x1="500.003" x2="-.097" y1="579.106" y2="1079.206" gradientTransform="translate(15.534 -96.774) scale(.1939)" gradientUnits="userSpaceOnUse">
+      <stop offset=".003" stop-color="#e44857"/>
+      <stop offset=".469" stop-color="#c711e1"/>
+      <stop offset="1" stop-color="#7f52ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#a)" d="M112.484 112.484H15.516V15.516h96.968L64 64Zm0 0"/></svg>
+<text fill="#f3f2ff" x="34" y="26" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600">Kotlin</text>
+</svg>
